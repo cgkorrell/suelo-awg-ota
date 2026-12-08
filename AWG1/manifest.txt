@@ -1,7 +1,7 @@
 schema=1
 target=AWG1
-version=0.3.0-rc4b-test
-build=30403
-file=AWG1_0.3.0-rc4b-test.bin
-size=1202432
-sha256=cbb1bc6bc3db9843102fe0e9374adc05f9baa95ef9a6aa37e4cf89374ae1f913
+version=0.3.0-rc4b-fix1
+build=30404
+file=AWG1_0.3.0-rc4b-fix1.bin
+size=1203088
+sha256=9f8bddc7ac8735a885de067b7bc07a3f9cd3866ee8f2ac3f061d93f16cff51bf
