@@ -1,0 +1,19 @@
+{
+  "build": 70001,
+  "compile_log_sha256": "254beb36b32445efcefdb7549f1f9e39df6808a02a7d9f76681a427148f63e9d",
+  "core_tree": "6095ea54125fd55147087ca66c4628af7740aa56",
+  "core_version": "0.8.0",
+  "device": "SUP1",
+  "fqbn": "esp32:esp32:esp32:FlashSize=4M,PartitionScheme=min_spiffs,DebugLevel=none",
+  "image_bytes": 1209680,
+  "image_file": "SUP1.ino.bin",
+  "image_sha256": "b37a7627d4db468be4bd57d8ff8d28b67d3e24b6ea6f3b26651d75ca7021d1dc",
+  "ref": "refs/heads/feature/sup1-build70001",
+  "repository": "cgkorrell/suelo-firmware",
+  "run_attempt": "1",
+  "run_id": "49074510218",
+  "schema": 1,
+  "source_commit": "e4a1e0ec55fc50d3eac6eee40210f92560528f61",
+  "toolchain_sha256": "01a41f591f67914417391d25b0d9ececf620220afdbd1aaed5ae5a593b908339",
+  "version": "0.7.0"
+}
