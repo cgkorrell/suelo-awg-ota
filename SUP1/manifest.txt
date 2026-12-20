@@ -1,7 +1,7 @@
 schema=1
 target=SUP1
-version=0.8.4
-build=80401
-file=SUP1_0.8.4.bin
-size=1233568
-sha256=50950aa2f693af8f88ea4dc6f94360b331fa462d527052a7896577386827dd42
+version=0.8.5
+build=80501
+file=SUP1_0.8.5.bin
+size=1231472
+sha256=05514183d55e2ec8dc1104c449c1b8b0942eab17bcd4a218c3bc84f84d68d6dd
