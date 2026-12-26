@@ -1,7 +1,7 @@
 schema=1
 target=AWG2
-version=0.8.12
-build=81201
-file=AWG2_0.8.12.bin
-size=1279600
-sha256=82dbf499f63f4b820fd34aa87b9e9696182ad93d7cca341bd85111058d152bd1
+version=0.8.13
+build=81301
+file=AWG2_0.8.13.bin
+size=1279632
+sha256=0c6bdbc37fd2f24e4dba7cca19d7bbca9222bcc002caaa3884d9436b905c6b07
