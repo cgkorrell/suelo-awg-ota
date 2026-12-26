@@ -1,7 +1,7 @@
 schema=1
 target=HMI1
-version=0.3.3
-build=30301
-file=HMI1_0.3.3.bin
-size=1303808
-sha256=b4c5dd95dbe250792e7ae45a5d7823027e4e1fbc442b853128e244e4c4228787
+version=0.3.4
+build=30401
+file=HMI1_0.3.4.bin
+size=1307936
+sha256=2af313be7b1a494711758ae4c1665222ae54e9f631a79ae20f571da8d3ada87b
