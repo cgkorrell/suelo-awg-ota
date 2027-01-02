@@ -1,0 +1,8 @@
+{
+  "app": "BMON",
+  "program_bytes": 1156439,
+  "slot_bytes": 1966080,
+  "image_bytes": 1156592,
+  "static_ram_bytes": 65836,
+  "static_ram_limit": 327680
+}

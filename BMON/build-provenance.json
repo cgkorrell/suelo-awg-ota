@@ -1,0 +1,19 @@
+{
+  "build": 10001,
+  "compile_log_sha256": "5a4d217294253289464e85138050b38344a333fe3be8c9ec5b2229cac8e9a91e",
+  "core_tree": "8f37bbbc6980fa9997dc04406d61ddeb0e36386f",
+  "core_version": "0.10.19",
+  "device": "BMON",
+  "fqbn": "esp32:esp32:esp32:FlashSize=4M,PartitionScheme=min_spiffs,DebugLevel=none",
+  "image_bytes": 1156592,
+  "image_file": "BMON.ino.bin",
+  "image_sha256": "07f02ff227d164c8bc3d3dc6897f85459a9680a5d307b010d10c9f1ecdf47386",
+  "ref": "refs/pull/7/merge",
+  "repository": "cgkorrell/suelo-firmware",
+  "run_attempt": "1",
+  "run_id": "53166769280",
+  "schema": 1,
+  "source_commit": "64e380498dbafae02b5934e87534af11acb8d87d",
+  "toolchain_sha256": "4c2054834bcc3dcd037a74b002fe54d171387803056a5ed14a160a86ab2d146c",
+  "version": "0.1.0"
+}

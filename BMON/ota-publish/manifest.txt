@@ -1,0 +1,7 @@
+schema=1
+target=BMON
+version=0.1.0
+build=10001
+file=BMON_0.1.0.bin
+size=1156592
+sha256=07f02ff227d164c8bc3d3dc6897f85459a9680a5d307b010d10c9f1ecdf47386

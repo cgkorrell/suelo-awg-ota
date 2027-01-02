@@ -1,0 +1,9 @@
+arduino-cli  Version: 1.6.1 Commit: 36efbd95c Date: 2026-12-17T17:11:23Z
+ID          Installed Latest Name
+esp32:esp32 3.3.0     3.3.12 esp32
+
+Name                  Installed   Available    Location Description
+HX711 Arduino Library 0.7.5       -            user     -
+OneWire               2.3.8       -            user     -
+PubSubClient          2.8         -            user     -
+
