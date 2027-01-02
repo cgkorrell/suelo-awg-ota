@@ -1,0 +1,7 @@
+schema=1
+target=SUP1
+version=0.8.14
+build=81401
+file=SUP1_0.8.14.bin
+size=1256768
+sha256=f638e6d6247666e9e0d6865bba8cdf52c7fb3152f323573fec43d01b75b0cb05

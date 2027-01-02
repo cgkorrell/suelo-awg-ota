@@ -1,0 +1,256 @@
+[
+    {
+        "name": "GrowLight",
+        "id": "ebcda15f1b3c673d37gddx",
+        "key": "JJ2K6CnN!d$q>bWi",
+        "mac": "84:e3:42:67:dc:5a",
+        "uuid": "587010ca1cf6a937",
+        "sn": "10001543200879",
+        "category": "cz",
+        "product_name": "Outdoor Smart Plug",
+        "product_id": "w4eof24hold0crox",
+        "biz_type": 18,
+        "model": "WF96S+",
+        "sub": false,
+        "icon": "https://images.tuyaus.com/smart/icon/ay15268968608698Wcu0/249bba6839cd6cad7d721c5a8252316d.png",
+        "mapping": {
+            "1": {
+                "code": "switch_1",
+                "type": "Boolean",
+                "values": {}
+            }
+        },
+        "ip": "",
+        "version": ""
+    },
+    {
+        "name": "AWG1_Pump",
+        "id": "eb5e9c2bb52ddc1d14twvx",
+        "key": "ap(OTG1o^d]|eJLk",
+        "mac": "50:8a:06:f6:fc:48",
+        "uuid": "6be59e3c136e9fb5",
+        "category": "cz",
+        "product_name": "Smart Socket",
+        "product_id": "apz6vr20ihprbzx7",
+        "biz_type": 18,
+        "model": "HYS-01-X5P-BK",
+        "sub": false,
+        "icon": "https://images.tuyaus.com/smart/icon/ay1488250737181CTA8y/1589527776fd937e7cd3d.png",
+        "mapping": {
+            "1": {
+                "code": "switch_1",
+                "type": "Boolean",
+                "values": {}
+            }
+        },
+        "ip": "192.168.0.44",
+        "version": "3.3"
+    },
+    {
+        "name": "AWG2_Pump",
+        "id": "eb679ab7b0adcd2befdxgh",
+        "key": "?oA-9g_Q)pi=q3m1",
+        "mac": "70:89:76:b6:29:c5",
+        "uuid": "e45654e07b60a336",
+        "category": "cz",
+        "product_name": "Smart Socket",
+        "product_id": "apz6vr20ihprbzx7",
+        "biz_type": 18,
+        "model": "HYS-01-X5P-BK",
+        "sub": false,
+        "icon": "https://images.tuyaus.com/smart/icon/ay1488250737181CTA8y/1589527776fd937e7cd3d.png",
+        "mapping": {
+            "1": {
+                "code": "switch_1",
+                "type": "Boolean",
+                "values": {}
+            }
+        },
+        "ip": "192.168.0.45",
+        "version": "3.3"
+    },
+    {
+        "name": "Front Room Lamp",
+        "id": "ebf994819895ac7e2eh2hm",
+        "key": "7887865f2defd52d",
+        "mac": "50:8a:06:f7:b7:ab",
+        "uuid": "1048bbefcf906033",
+        "category": "cz",
+        "product_name": "Smart Socket",
+        "product_id": "apz6vr20ihprbzx7",
+        "biz_type": 18,
+        "model": "HYS-01-X5P-BK",
+        "sub": false,
+        "icon": "https://images.tuyaus.com/smart/icon/ay1488250737181CTA8y/1589527776fd937e7cd3d.png",
+        "mapping": {
+            "1": {
+                "code": "switch_1",
+                "type": "Boolean",
+                "values": {}
+            }
+        },
+        "ip": "",
+        "version": ""
+    },
+    {
+        "name": "Upstairs Bathroom Heater",
+        "id": "eb5ba748555db74e0b94ka",
+        "key": "c2a2d191b30a2075",
+        "mac": "84:e3:42:67:e2:d7",
+        "uuid": "0a5fe66b0a7c1a42",
+        "sn": "10001543200C10",
+        "category": "cz",
+        "product_name": "Outdoor Smart Plug",
+        "product_id": "w4eof24hold0crox",
+        "biz_type": 18,
+        "model": "WF96S+",
+        "sub": false,
+        "icon": "https://images.tuyaus.com/smart/icon/ay15268968608698Wcu0/249bba6839cd6cad7d721c5a8252316d.png",
+        "mapping": {
+            "1": {
+                "code": "switch_1",
+                "type": "Boolean",
+                "values": {}
+            }
+        },
+        "ip": "",
+        "version": ""
+    },
+    {
+        "name": "Dehumidifier",
+        "id": "ebe649026ea377def1enwb",
+        "key": "a0aec6296a01a531",
+        "mac": "84:e3:42:67:de:6f",
+        "uuid": "1191d8dfab86d34e",
+        "sn": "1000154320092B",
+        "category": "cz",
+        "product_name": "Outdoor Smart Plug",
+        "product_id": "w4eof24hold0crox",
+        "biz_type": 18,
+        "model": "WF96S+",
+        "sub": false,
+        "icon": "https://images.tuyaus.com/smart/icon/ay15268968608698Wcu0/249bba6839cd6cad7d721c5a8252316d.png",
+        "mapping": {
+            "1": {
+                "code": "switch_1",
+                "type": "Boolean",
+                "values": {}
+            }
+        },
+        "ip": "",
+        "version": ""
+    },
+    {
+        "name": "Hot Water Circulator",
+        "id": "ebf4329233deff37d5rzul",
+        "key": "cf258bfcb5458898",
+        "mac": "84:e3:42:67:d9:9c",
+        "uuid": "9802bc10fc70e413",
+        "sn": "10001543201036",
+        "category": "cz",
+        "product_name": "Outdoor Smart Plug",
+        "product_id": "w4eof24hold0crox",
+        "biz_type": 18,
+        "model": "WF96S+",
+        "sub": false,
+        "icon": "https://images.tuyaus.com/smart/icon/ay15268968608698Wcu0/249bba6839cd6cad7d721c5a8252316d.png",
+        "mapping": {
+            "1": {
+                "code": "switch_1",
+                "type": "Boolean",
+                "values": {}
+            }
+        },
+        "ip": "",
+        "version": ""
+    },
+    {
+        "name": "Front Christmas lights",
+        "id": "eb33a3e07f9e4dc9e5rwvk",
+        "key": "9bb57ae692b3f1c1",
+        "mac": "d4:a6:51:77:41:9c",
+        "uuid": "1260d6cbe5af9c93",
+        "sn": "10000784500088",
+        "category": "tgkg",
+        "product_name": "Mini Outdoor Dimmer Plug",
+        "product_id": "3dtkcrzy2xeibrgn",
+        "biz_type": 18,
+        "model": "WF96SD",
+        "sub": false,
+        "icon": "https://images.tuyaus.com/smart/icon/ay15268968608698Wcu0/51e0a97fd61da129310eca75fb9b7246.png",
+        "mapping": {
+            "1": {
+                "code": "switch_led_1",
+                "type": "Boolean",
+                "values": {}
+            },
+            "2": {
+                "code": "bright_value_1",
+                "type": "Integer",
+                "values": {
+                    "unit": "",
+                    "min": 10,
+                    "max": 1000,
+                    "scale": 0,
+                    "step": 1
+                }
+            },
+            "3": {
+                "code": "brightness_min_1",
+                "type": "Integer",
+                "values": {
+                    "unit": "",
+                    "min": 10,
+                    "max": 1000,
+                    "scale": 0,
+                    "step": 1
+                }
+            },
+            "4": {
+                "code": "led_type_1",
+                "type": "Enum",
+                "values": {
+                    "range": [
+                        "led",
+                        "incandescent",
+                        "halogen"
+                    ]
+                }
+            },
+            "5": {
+                "code": "brightness_max_1",
+                "type": "Integer",
+                "values": {
+                    "min": 10,
+                    "max": 1000,
+                    "scale": 0,
+                    "step": 1
+                }
+            },
+            "6": {
+                "code": "countdown_1",
+                "type": "Integer",
+                "values": {
+                    "unit": "s",
+                    "min": 0,
+                    "max": 86400,
+                    "scale": 0,
+                    "step": 1
+                }
+            },
+            "14": {
+                "code": "relay_status",
+                "type": "Enum",
+                "values": {
+                    "range": [
+                        "off",
+                        "on",
+                        "memory"
+                    ]
+                }
+            }
+        },
+        "ip": "",
+        "version": ""
+    }
+]

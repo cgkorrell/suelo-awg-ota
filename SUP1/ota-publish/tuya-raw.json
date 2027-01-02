@@ -1,0 +1,391 @@
+{
+    "result": [
+        {
+            "active_time": 1737570173,
+            "biz_type": 18,
+            "category": "cz",
+            "create_time": 1737570173,
+            "icon": "smart/icon/ay15268968608698Wcu0/249bba6839cd6cad7d721c5a8252316d.png",
+            "id": "ebcda15f1b3c673d37gddx",
+            "ip": "23.127.165.244",
+            "lat": "37.97",
+            "local_key": "JJ2K6CnN!d$q>bWi",
+            "lon": "-122.56",
+            "model": "WF96S+",
+            "name": "GrowLight ",
+            "online": true,
+            "owner_id": "64873066",
+            "product_id": "w4eof24hold0crox",
+            "product_name": "Outdoor Smart Plug",
+            "status": [
+                {
+                    "code": "switch_1",
+                    "value": false
+                }
+            ],
+            "sub": false,
+            "time_zone": "-08:00",
+            "uid": "az1645758731506QScym",
+            "update_time": 1798904763,
+            "uuid": "587010ca1cf6a937",
+            "mapping": {
+                "1": {
+                    "code": "switch_1",
+                    "type": "Boolean",
+                    "values": {}
+                }
+            }
+        },
+        {
+            "active_time": 1798852038,
+            "biz_type": 18,
+            "category": "cz",
+            "create_time": 1791595282,
+            "icon": "smart/icon/ay1488250737181CTA8y/1589527776fd937e7cd3d.png",
+            "id": "eb5e9c2bb52ddc1d14twvx",
+            "ip": "153.67.17.219",
+            "lat": "",
+            "local_key": "ap(OTG1o^d]|eJLk",
+            "lon": "",
+            "model": "HYS-01-X5P-BK",
+            "name": "AWG1_Pump",
+            "online": true,
+            "owner_id": "64873066",
+            "product_id": "apz6vr20ihprbzx7",
+            "product_name": "Smart Socket",
+            "status": [
+                {
+                    "code": "switch_1",
+                    "value": false
+                }
+            ],
+            "sub": false,
+            "time_zone": "-08:00",
+            "uid": "az1645758731506QScym",
+            "update_time": 1798893105,
+            "uuid": "6be59e3c136e9fb5",
+            "mapping": {
+                "1": {
+                    "code": "switch_1",
+                    "type": "Boolean",
+                    "values": {}
+                }
+            }
+        },
+        {
+            "active_time": 1798852874,
+            "biz_type": 18,
+            "category": "cz",
+            "create_time": 1798852874,
+            "icon": "smart/icon/ay1488250737181CTA8y/1589527776fd937e7cd3d.png",
+            "id": "eb679ab7b0adcd2befdxgh",
+            "ip": "153.67.17.219",
+            "lat": "",
+            "local_key": "?oA-9g_Q)pi=q3m1",
+            "lon": "",
+            "model": "HYS-01-X5P-BK",
+            "name": "AWG2_Pump",
+            "online": true,
+            "owner_id": "64873066",
+            "product_id": "apz6vr20ihprbzx7",
+            "product_name": "Smart Socket",
+            "status": [
+                {
+                    "code": "switch_1",
+                    "value": false
+                }
+            ],
+            "sub": false,
+            "time_zone": "-08:00",
+            "uid": "az1645758731506QScym",
+            "update_time": 1798885540,
+            "uuid": "e45654e07b60a336",
+            "mapping": {
+                "1": {
+                    "code": "switch_1",
+                    "type": "Boolean",
+                    "values": {}
+                }
+            }
+        },
+        {
+            "active_time": 1654315586,
+            "biz_type": 18,
+            "category": "cz",
+            "create_time": 1654315586,
+            "icon": "smart/icon/ay1488250737181CTA8y/1589527776fd937e7cd3d.png",
+            "id": "ebf994819895ac7e2eh2hm",
+            "ip": "23.127.165.244",
+            "lat": "37.96",
+            "local_key": "7887865f2defd52d",
+            "lon": "-122.55",
+            "model": "HYS-01-X5P-BK",
+            "name": "Front Room Lamp",
+            "online": true,
+            "owner_id": "64873066",
+            "product_id": "apz6vr20ihprbzx7",
+            "product_name": "Smart Socket",
+            "status": [
+                {
+                    "code": "switch_1",
+                    "value": false
+                }
+            ],
+            "sub": false,
+            "time_zone": "-07:00",
+            "uid": "az1645758731506QScym",
+            "update_time": 1798885397,
+            "uuid": "1048bbefcf906033",
+            "mapping": {
+                "1": {
+                    "code": "switch_1",
+                    "type": "Boolean",
+                    "values": {}
+                }
+            }
+        },
+        {
+            "active_time": 1670645932,
+            "biz_type": 18,
+            "category": "cz",
+            "create_time": 1670645932,
+            "icon": "smart/icon/ay15268968608698Wcu0/249bba6839cd6cad7d721c5a8252316d.png",
+            "id": "eb5ba748555db74e0b94ka",
+            "ip": "23.127.165.244",
+            "lat": "37.96",
+            "local_key": "c2a2d191b30a2075",
+            "lon": "-122.55",
+            "model": "WF96S+",
+            "name": "Upstairs Bathroom Heater",
+            "online": true,
+            "owner_id": "64873066",
+            "product_id": "w4eof24hold0crox",
+            "product_name": "Outdoor Smart Plug",
+            "status": [
+                {
+                    "code": "switch_1",
+                    "value": false
+                }
+            ],
+            "sub": false,
+            "time_zone": "-08:00",
+            "uid": "az1645758731506QScym",
+            "update_time": 1798874044,
+            "uuid": "0a5fe66b0a7c1a42",
+            "mapping": {
+                "1": {
+                    "code": "switch_1",
+                    "type": "Boolean",
+                    "values": {}
+                }
+            }
+        },
+        {
+            "active_time": 1673740248,
+            "biz_type": 18,
+            "category": "cz",
+            "create_time": 1673740248,
+            "icon": "smart/icon/ay15268968608698Wcu0/249bba6839cd6cad7d721c5a8252316d.png",
+            "id": "ebe649026ea377def1enwb",
+            "ip": "23.127.165.244",
+            "lat": "37.96",
+            "local_key": "a0aec6296a01a531",
+            "lon": "-122.55",
+            "model": "WF96S+",
+            "name": "Dehumidifier ",
+            "online": true,
+            "owner_id": "64873066",
+            "product_id": "w4eof24hold0crox",
+            "product_name": "Outdoor Smart Plug",
+            "status": [
+                {
+                    "code": "switch_1",
+                    "value": true
+                }
+            ],
+            "sub": false,
+            "time_zone": "-08:00",
+            "uid": "az1645758731506QScym",
+            "update_time": 1798868705,
+            "uuid": "1191d8dfab86d34e",
+            "mapping": {
+                "1": {
+                    "code": "switch_1",
+                    "type": "Boolean",
+                    "values": {}
+                }
+            }
+        },
+        {
+            "active_time": 1678669348,
+            "biz_type": 18,
+            "category": "cz",
+            "create_time": 1678669348,
+            "icon": "smart/icon/ay15268968608698Wcu0/249bba6839cd6cad7d721c5a8252316d.png",
+            "id": "ebf4329233deff37d5rzul",
+            "ip": "23.127.165.244",
+            "lat": "37.96",
+            "local_key": "cf258bfcb5458898",
+            "lon": "-122.55",
+            "model": "WF96S+",
+            "name": "Hot Water Circulator",
+            "online": false,
+            "owner_id": "64873066",
+            "product_id": "w4eof24hold0crox",
+            "product_name": "Outdoor Smart Plug",
+            "status": [
+                {
+                    "code": "switch_1",
+                    "value": false
+                }
+            ],
+            "sub": false,
+            "time_zone": "-07:00",
+            "uid": "az1645758731506QScym",
+            "update_time": 1790399721,
+            "uuid": "9802bc10fc70e413",
+            "mapping": {
+                "1": {
+                    "code": "switch_1",
+                    "type": "Boolean",
+                    "values": {}
+                }
+            }
+        },
+        {
+            "active_time": 1654315160,
+            "biz_type": 18,
+            "category": "tgkg",
+            "create_time": 1654315160,
+            "icon": "smart/icon/ay15268968608698Wcu0/51e0a97fd61da129310eca75fb9b7246.png",
+            "id": "eb33a3e07f9e4dc9e5rwvk",
+            "ip": "23.127.165.244",
+            "lat": "37.96",
+            "local_key": "9bb57ae692b3f1c1",
+            "lon": "-122.55",
+            "model": "WF96SD",
+            "name": "Front Christmas lights ",
+            "online": false,
+            "owner_id": "64873066",
+            "product_id": "3dtkcrzy2xeibrgn",
+            "product_name": "Mini Outdoor Dimmer Plug",
+            "status": [
+                {
+                    "code": "switch_led_1",
+                    "value": true
+                },
+                {
+                    "code": "bright_value_1",
+                    "value": 498
+                },
+                {
+                    "code": "brightness_min_1",
+                    "value": 10
+                },
+                {
+                    "code": "led_type_1",
+                    "value": "led"
+                },
+                {
+                    "code": "brightness_max_1",
+                    "value": 1000
+                },
+                {
+                    "code": "countdown_1",
+                    "value": 0
+                },
+                {
+                    "code": "relay_status",
+                    "value": "off"
+                }
+            ],
+            "sub": false,
+            "time_zone": "-07:00",
+            "uid": "az1645758731506QScym",
+            "update_time": 1770254846,
+            "uuid": "1260d6cbe5af9c93",
+            "mapping": {
+                "1": {
+                    "code": "switch_led_1",
+                    "type": "Boolean",
+                    "values": {}
+                },
+                "2": {
+                    "code": "bright_value_1",
+                    "type": "Integer",
+                    "values": {
+                        "unit": "",
+                        "min": 10,
+                        "max": 1000,
+                        "scale": 0,
+                        "step": 1
+                    }
+                },
+                "3": {
+                    "code": "brightness_min_1",
+                    "type": "Integer",
+                    "values": {
+                        "unit": "",
+                        "min": 10,
+                        "max": 1000,
+                        "scale": 0,
+                        "step": 1
+                    }
+                },
+                "4": {
+                    "code": "led_type_1",
+                    "type": "Enum",
+                    "values": {
+                        "range": [
+                            "led",
+                            "incandescent",
+                            "halogen"
+                        ]
+                    }
+                },
+                "5": {
+                    "code": "brightness_max_1",
+                    "type": "Integer",
+                    "values": {
+                        "min": 10,
+                        "max": 1000,
+                        "scale": 0,
+                        "step": 1
+                    }
+                },
+                "6": {
+                    "code": "countdown_1",
+                    "type": "Integer",
+                    "values": {
+                        "unit": "s",
+                        "min": 0,
+                        "max": 86400,
+                        "scale": 0,
+                        "step": 1
+                    }
+                },
+                "14": {
+                    "code": "relay_status",
+                    "type": "Enum",
+                    "values": {
+                        "range": [
+                            "off",
+                            "on",
+                            "memory"
+                        ]
+                    }
+                }
+            }
+        }
+    ],
+    "success": true,
+    "t": 1798905230111,
+    "tid": "b3aa6b5c06c411f28bb7ee43311bc799",
+    "file": {
+        "name": "tuya-raw.json",
+        "description": "Full raw list of Tuya devices.",
+        "account": "p5aayq88fq4rhy8kv44h",
+        "date": "2027-01-02T07:54:03.253070",
+        "tinytuya": "1.20.0"
+    }
+}
